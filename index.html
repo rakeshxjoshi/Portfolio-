@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rakesh Joshi — Python & ML</title>
+    <meta
+      name="description"
+      content="Portfolio, Python developer and machine learning student."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header / Nav -->
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">
+            <!-- Simple CPU + snake/Python-inspired logo -->
+            <svg
+              viewBox="0 0 64 64"
+              width="28"
+              height="28"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect
+                x="14"
+                y="14"
+                width="36"
+                height="36"
+                rx="6"
+                stroke="currentColor"
+              ></rect>
+              <path d="M20 26h24M20 38h24M26 20v24M38 20v24" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <strong>Rakesh Joshi</strong>
+            <span>Empowering AI through Python</span>
+          </div>
+        </div>
+        <nav class="main-nav" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+          <button
+            id="themeToggle"
+            class="icon-btn"
+            aria-label="Toggle dark mode"
+            title="Toggle theme"
+          >
+            🌓
+          </button>
+          <a class="btn small" href="resume.pdf" download>Resume</a>
+        </nav>
+        <button
+          id="mobileMenu"
+          class="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="drawer" hidden>
+      <a href="#home" onclick="closeDrawer()">Home</a>
+      <a href="#about" onclick="closeDrawer()">About</a>
+      <a href="#projects" onclick="closeDrawer()">Projects</a>
+      <a href="#blog" onclick="closeDrawer()">Blog</a>
+      <a href="#contact" onclick="closeDrawer()">Contact</a>
+      <a class="btn small" href="resume.pdf" download>Resume</a>
+    </div>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Hi, I’m <span class="accent">Rakesh Joshi</span></h1>
+          <p class="lead">
+            Python Developer & Machine Learning Student based at Dallas College,
+            Texas, USA. I build reliable, human‑centered AI systems—from data to
+            deployment.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="#projects">View My Work</a>
+            <a class="btn ghost" href="#contact">Get in Touch</a>
+          </div>
+          <div class="socials">
+            <a
+              href="https://github.com/yourhandle"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+              >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/yourhandle/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              >LinkedIn</a
+            >
+            <a
+              href="https://twitter.com/yourhandle"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Twitter"
+              >Twitter</a
+            >
+          </div>
+        </div>
+        <div class="hero-image">
+          <figure class="img-frame">
+            <img src="picture_1.jpg" alt="Abstract tech background" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tech -->
+    <section class="section" aria-labelledby="skillsTitle">
+      <div class="container">
+        <h2 id="skillsTitle">Skills Snapshot</h2>
+        <div class="skills-grid">
+          <!-- Bars -->
+          <div class="skills-bars">
+            <div class="bar">
+              <span>Python</span>
+              <div class="bar-fill" style="--pct: 95%"></div>
+            </div>
+            <div class="bar">
+              <span>Machine Learning</span>
+              <div class="bar-fill" style="--pct: 92%"></div>
+            </div>
+            <div class="bar">
+              <span>Deep Learning</span>
+              <div class="bar-fill" style="--pct: 88%"></div>
+            </div>
+            <div class="bar">
+              <span>Data Engineering</span>
+              <div class="bar-fill" style="--pct: 75%"></div>
+            </div>
+            <div class="bar">
+              <span>MLOps</span>
+              <div class="bar-fill" style="--pct: 70%"></div>
+            </div>
+            <div class="bar">
+              <span>Visualization</span>
+              <div class="bar-fill" style="--pct: 85%"></div>
+            </div>
+          </div>
+          <!-- Tech badges -->
+          <div class="tech-badges">
+            <span class="chip">Python</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Keras</span>
+            <span class="chip">PyTorch</span>
+            <span class="chip">scikit‑learn</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">NumPy</span>
+            <span class="chip">Matplotlib</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Docker</span>
+            <span class="chip">AWS</span>
+            <span class="chip">SQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section alt" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div>
+          <h2 id="aboutTitle">About Me</h2>
+          <p>
+            I’m a Python developer passionate about building end‑to‑end machine
+            learning solutions that solve real problems. I am currently pursuing
+            an <strong>Associate of Science</strong> at
+            <strong>Dallas College, Texas, USA</strong>, where I’m strengthening
+            foundations in computer science and mathematics while exploring
+            applied ML.
+          </p>
+          <p>
+            My journey into ML started with curiosity about how machines learn
+            patterns from messy, human data. That curiosity is shaping my path
+            as I combine solid engineering habits with careful experimentation
+            to craft systems that are accurate, reliable, and fair.
+          </p>
+          <div class="about-split">
+            <div>
+              <h3>Tech Passion</h3>
+              <p>
+                I love rapid prototyping, model interpretability, and tooling
+                that shortens the path from idea to impact. Recently, I’ve been
+                exploring RAG, compact LLMs, and responsible evaluation
+                practices.
+              </p>
+            </div>
+            <div>
+              <h3>Beyond the Code</h3>
+              <p>
+                When I’m not coding, you’ll find me hiking scenic trails,
+                sketching UI ideas, or experimenting with creative coding
+                sketches. I also mentor newcomers to Python and ML.
+              </p>
+            </div>
+          </div>
+        </div>
+        <aside class="facts">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>
+              <strong>Education:</strong> Associate of Science, Dallas College,
+              Texas, USA
+            </li>
+            <li>
+              <strong>Experience:</strong> Student & aspiring ML/AI developer
+            </li>
+            <li><strong>Location:</strong> Dallas College, Texas, USA</li>
+            <li><strong>Hobbies:</strong> Hiking, sketches, coffee</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="projectsTitle">Featured Projects</h2>
+          <div class="filters">
+            <label for="projectFilter" class="visually-hidden"
+              >Filter projects</label
+            >
+            <select id="projectFilter">
+              <option>All</option>
+              <option>ML Models</option>
+              <option>Deep Learning</option>
+              <option>Data Analysis</option>
+              <option>Open Source</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="projectGrid" class="cards">
+          <!-- Cards populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section alt" aria-labelledby="blogTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="blogTitle">Blog</h2>
+          <div class="filters">
+            <label class="visually-hidden" for="blogSearch"
+              >Search articles</label
+            >
+            <input
+              id="blogSearch"
+              type="search"
+              placeholder="Search articles..."
+            />
+            <label class="visually-hidden" for="blogCategory">Category</label>
+            <select id="blogCategory">
+              <option>All</option>
+              <option>Python Tips</option>
+              <option>ML Tutorials</option>
+              <option>AI Research</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="blogGrid" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- Tiny ML Demo -->
+    <section id="demo" class="section" aria-labelledby="demoTitle">
+      <div class="container">
+        <h2 id="demoTitle">Try a Tiny ML Demo</h2>
+        <p class="muted">
+          A tiny Naive Bayes sentiment classifier runs in your browser. Type a
+          sentence and see the prediction.
+        </p>
+        <div class="demo-box">
+          <input
+            id="demoInput"
+            type="text"
+            placeholder="Type something..."
+            value="I love how clean the codebase is!"
+          />
+          <span id="demoBadge" class="badge">POSITIVE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt" aria-labelledby="contactTitle">
+      <div class="container contact-grid">
+        <div>
+          <h2 id="contactTitle">Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:bivasa.dev@example.com">bivasa.dev@example.com</a>
+            </li>
+            <li>
+              <strong>GitHub:</strong>
+              <a
+                href="https://github.com/yourhandle"
+                target="_blank"
+                rel="noreferrer"
+                >github.com/yourhandle</a
+              >
+            </li>
+            <li>
+              <strong>LinkedIn:</strong>
+              <a
+                href="https://www.linkedin.com/in/yourhandle/"
+                target="_blank"
+                rel="noreferrer"
+                >linkedin.com/in/yourhandle</a
+              >
+            </li>
+            <li>
+              <strong>Twitter:</strong>
+              <a
+                href="https://twitter.com/yourhandle"
+                target="_blank"
+                rel="noreferrer"
+                >@yourhandle</a
+              >
+            </li>
+          </ul>
+          <form
+            action="https://formspree.io/f/your-form-id"
+            method="POST"
+            class="contact-form"
+          >
+            <div class="row">
+              <input required name="name" placeholder="Your name" />
+              <input required type="email" name="email" placeholder="Email" />
+            </div>
+            <input required name="subject" placeholder="Subject" />
+            <textarea required name="message" placeholder="Message"></textarea>
+            <button class="btn" type="submit">Send</button>
+          </form>
+        </div>
+        <aside>
+          <figure class="img-frame tall">
+            <img
+              src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1600&auto=format&fit=crop"
+              alt="Contact art"
+            />
+          </figure>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        © <span id="year"></span> Rakesh Joshi, Who is the python developer and
+        full stack developer. Built with love for Python & ML.
+        <button
+          class="back-to-top"
+          onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        >
+          ↑
+        </button>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
